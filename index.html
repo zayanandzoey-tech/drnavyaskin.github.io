@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya's Skin & Hair Clinic — Dr. Navya M, Kasavanahalli, Bangalore</title>
+    <meta name="description" content="Navya's Skin & Hair Clinic is a trusted dermatologist in Kasavanahalli, Bangalore. 4.9★ rating from 156 reviews. Dermatology, cosmetology, and hair treatments led by Dr. Navya M. Book your appointment today.">
+    <link rel="icon" type="image/png" href="assets/photo11.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="format-detection" content="telephone=no">
+    <style>
+        /* =====================================================================
+           Design tokens — warm, organic, editorial healthcare
+           ===================================================================== */
+        :root {
+            /* Backgrounds */
+            --bg: #FAF9F6;
+            --bg-alt: #F1EFEA;
+            --surface: #FFFFFF;
+
+            /* Text */
+            --text: #1C2321;
+            --text-secondary: #4A5552;
+            --text-muted: #7A8580;
+
+            /* Accent — deep sage green, used sparingly */
+            --accent: #2F5249;
+            --accent-hover: #243E36;
+            --accent-soft: #E3ECE8;
+
+            /* Borders & lines */
+            --border: #E7E4DC;
+            --border-soft: #F0EDE4;
+
+            /* UI */
+            --radius: 20px;
+            --radius-sm: 10px;
+            --transition: 250ms ease;
+            --max-width: 1140px;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.65;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        img, picture, video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a { color: inherit; text-decoration: none; }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+        .skip-link:focus {
+            position: fixed;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 12px;
+            width: auto;
+            height: auto;
+            padding: 8px 14px;
+            background: var(--bg-alt);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            z-index: 9999;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* =====================================================================
+           Typography
+           ===================================================================== */
+        h1, h2, h3, h4, .serif {
+            font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.15;
+        }
+
+        .kicker {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        /* =====================================================================
+           Header / Navigation — sticky, frosted glass, minimalist
+           ===================================================================== */
+        .topbar {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            font-weight: 500;
+            padding: 6px 0;
+            letter-spacing: 0.02em;
+        }
+        .topbar-inner {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .topbar a { color: var(--text-muted); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+        .topbar a:hover { color: var(--accent); }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(250, 249, 246, 0.85);
+            backdrop-filter: blur(16px) saturate(180%);
+            -webkit-backdrop-filter: blur(16px) saturate(180%);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 0;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; border: 1px solid var(--border); }
+        .logo-text { font-family: 'Instrument Serif', serif; font-weight: 800; font-size: 1.35rem; color: var(--text); letter-spacing: -0.03em; }
+        .logo-text span { color: var(--accent); }
+
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+        }
+        .nav-links a:hover { color: var(--accent); }
+
+        .nav-cta {
+            background: var(--accent);
+            color: #fff;
+            padding: 11px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background var(--transition), transform var(--transition);
+        }
+        .nav-cta:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.35rem;
+            background: none;
+            border: none;
+            color: var(--text);
+            cursor: pointer;
+            line-height: 1;
+            padding: 4px;
+        }
+
+        /* Mobile menu overlay */
+        .menu-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(28, 35, 33, 0.75);
+            backdrop-filter: blur(8px);
+            z-index: 1100;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity var(--transition);
+        }
+        .menu-panel {
+            position: fixed;
+            top: 0; right: 0;
+            width: 78%;
+            max-width: 360px;
+            height: 100%;
+            background: var(--surface);
+            z-index: 1101;
+            padding: 72px 28px 40px;
+            transform: translateX(100%);
+            transition: transform 340ms cubic-bezier(0.2, 0, 0, 1);
+            border-left: 1px solid var(--border);
+            overflow-y: auto;
+        }
+        .menu-panel.open { transform: translateX(0); }
+        .menu-overlay.open { opacity: 1; pointer-events: auto; }
+        .menu-panel .logo {
+            margin-bottom: 40px;
+        }
+        .menu-panel .logo-text { font-size: 1.25rem; }
+        .menu-links { display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px; }
+        .menu-links a {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--text);
+            letter-spacing: -0.01em;
+        }
+        .menu-links a:hover { color: var(--accent); }
+        .menu-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            width: 100%;
+        }
+        .menu-close {
+            position: absolute;
+            top: 22px; right: 24px;
+            background: none; border: none; font-size: 1.5rem; color: var(--text-muted); cursor: pointer; line-height: 1;
+        }
+
+        /* =====================================================================
+           Hero — editorial asymmetric split
+           ===================================================================== */
+        .hero {
+            position: relative;
+            padding: 0;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 0.88fr;
+            align-items: center;
+            gap: 0;
+            min-height: 84vh;
+        }
+        .hero-text {
+            padding: 10vh 6vw;
+            max-width: 640px;
+        }
+        .hero-kicker { margin-bottom: 14px; }
+        .hero h1 {
+            font-size: clamp(2.4rem, 4.5vw, 4.2rem);
+            margin-bottom: 20px;
+            color: var(--text);
+        }
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+            max-width: 520px;
+            margin-bottom: 26px;
+        }
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .hero-trust {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            font-weight: 600;
+            border-top: 1px solid var(--border-soft);
+            padding-top: 14px;
+            display: inline-flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .hero-image {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 52px 6vw 52px 0;
+        }
+        .hero-image .frame {
+            width: 100%;
+            height: 62vh;
+            max-height: 560px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            background: var(--bg-alt);
+        }
+        .hero-image .frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: none;
+            border-radius: 10px;
+            font-family: inherit;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background var(--transition), color var(--transition), transform var(--transition);
+            text-align: center;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            padding: 13px 26px;
+            font-size: 0.95rem;
+        }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+        .btn-outline {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 12px 25px;
+            font-size: 0.95rem;
+        }
+        .btn-outline:hover { background: var(--bg-alt); border-color: var(--accent); }
+        .btn-whatsapp {
+            background: var(--accent);
+            color: #fff;
+            padding: 13px 26px;
+            font-size: 0.95rem;
+        }
+        .btn-whatsapp:hover { background: var(--accent-hover); }
+        .btn-link {
+            background: none;
+            border: none;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0;
+        }
+        .btn-link:hover { text-decoration: underline; }
+
+        /* =====================================================================
+           Sections
+           ===================================================================== */
+        .section {
+            padding: 80px 0;
+        }
+        .section-alt { background: var(--bg-alt); }
+
+        .section-head {
+            margin-bottom: 56px;
+            max-width: 700px;
+        }
+        .section-head h2 {
+            font-size: clamp(2rem, 3vw, 2.8rem);
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+        .section-head p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        /* =====================================================================
+           Services — asymmetric editorial blocks, no identical card grids
+           ===================================================================== */
+        .feature {
+            display: grid;
+            grid-template-columns: 1fr 0.72fr;
+            gap: 56px;
+            align-items: center;
+            margin-bottom: 86px;
+            border-bottom: 1px solid var(--border-soft);
+            padding-bottom: 56px;
+        }
+        .feature.reverse .feature-body { order: 2; }
+        .feature.reverse .feature-image { order: 1; }
+        .feature-title {
+            font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+            margin-bottom: 14px;
+            color: var(--text);
+        }
+        .feature-desc {
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 20px;
+            max-width: 480px;
+        }
+        .feature-image .frame {
+            width: 100%;
+            height: 460px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            background: var(--bg-alt);
+        }
+        .feature-image .frame img { width: 100%; height: 100%; object-fit: cover; }
+
+        .service-registry {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 26px;
+            margin-top: 10px;
+        }
+        .service-item {
+            display: flex;
+            align-items: baseline;
+            gap: 14px;
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border-soft);
+        }
+        .service-item:last-child { border-bottom: none; }
+        .service-number {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+        .service-item h4 {
+            font-size: 1rem;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+        .service-item p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* =====================================================================
+           Reviews — editorial testimonial slider
+           ===================================================================== */
+        .reviews { background: var(--bg-alt); }
+        .review-slider {
+            max-width: 760px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .review-card {
+            display: none;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 44px 40px 40px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .review-card.active { display: block; }
+        .review-card::before {
+            content: '\201C';
+            position: absolute;
+            top: 18px; left: 24px;
+            font-family: 'Instrument Serif', serif;
+            font-size: 7rem;
+            color: var(--border-soft);
+            line-height: 1;
+        }
+        .review-quote {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.35rem;
+            font-style: italic;
+            color: var(--text);
+            line-height: 1.7;
+            margin-bottom: 26px;
+            position: relative;
+            z-index: 1;
+        }
+        .review-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .review-author {
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--text);
+        }
+        .review-source {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        .review-stars {
+            color: var(--accent);
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+
+        .review-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 34px;
+        }
+        .review-nav button {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            width: 40px; height: 40px;
+            cursor: pointer;
+            color: var(--text-secondary);
+            transition: all var(--transition);
+        }
+        .review-nav button:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #fff;
+        }
+        .review-dots {
+            display: flex;
+            gap: 8px;
+            margin-top: 14px;
+            justify-content: center;
+        }
+        .review-dots button {
+            width: 8px; height: 8px;
+            border-radius: 50%;
+            border: none;
+            background: var(--border-soft);
+            cursor: pointer;
+            padding: 0;
+        }
+        .review-dots button.active { background: var(--accent); }
+
+        .review-cta {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .review-cta a {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        .review-cta a:hover { color: var(--accent-hover); }
+
+        /* =====================================================================
+           Gallery — editorial masonry grid + lightbox
+           ===================================================================== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+        .gallery-item {
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            background: var(--bg-alt);
+            cursor: pointer;
+            position: relative;
+        }
+        .gallery-item img {
+            width: 100%; height: 100%; object-fit: cover;
+            display: block;
+            transition: transform 400ms ease;
+        }
+        .gallery-item:hover img { transform: scale(1.06); }
+        .gallery-item:nth-child(4n+2) { grid-row: span 2; }
+        .gallery-item:nth-child(4n+4) { grid-row: span 2; }
+        .gallery-caption {
+            position: absolute;
+            bottom: 12px; left: 14px; right: 14px;
+            font-size: 0.75rem;
+            color: #fff;
+            background: rgba(28, 35, 33, 0.55);
+            padding: 4px 8px;
+            border-radius: 6px;
+            backdrop-filter: blur(4px);
+            opacity: 0;
+            transition: opacity var(--transition);
+        }
+        .gallery-item:hover .gallery-caption { opacity: 1; }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed; inset: 0;
+            background: rgba(12, 14, 13, 0.88);
+            backdrop-filter: blur(10px);
+            z-index: 2000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 300ms ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .lightbox.open { opacity: 1; pointer-events: auto; }
+        .lightbox img {
+            max-width: 88vw;
+            max-height: 82vh;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.25);
+            box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 32px; right: 32px;
+            background: none; border: none;
+            font-size: 2rem; color: #fff;
+            cursor: pointer; line-height: 1;
+        }
+        .lightbox-caption {
+            position: absolute;
+            bottom: 40px;
+            color: #fff; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase;
+        }
+
+        /* =====================================================================
+           CTA band
+           ===================================================================== */
+        .cta-band {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 56px 24px;
+            text-align: center;
+            margin: 14px 0;
+        }
+        .cta-band h2 {
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+        .cta-band p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            max-width: 560px;
+            margin: 0 auto 26px;
+        }
+        .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+        /* =====================================================================
+           Contact — info + map + hours
+           ===================================================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 0.62fr;
+            gap: 56px;
+            align-items: start;
+        }
+        .contact-info h2 {
+            font-size: clamp(1.9rem, 3vw, 2.4rem);
+            margin-bottom: 10px;
+            color: var(--text);
+        }
+        .contact-info p.intro {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 34px;
+            max-width: 480px;
+        }
+        .contact-item {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 24px;
+            align-items: flex-start;
+        }
+        .contact-item .mark {
+            flex-shrink: 0;
+            width: 40px; height: 40px;
+            background: var(--accent-soft);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.15rem;
+            color: var(--accent);
+        }
+        .contact-item h3 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+            color: var(--text);
+        }
+        .contact-item p, .contact-item a {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .contact-item a {
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+        .contact-item a:hover { color: var(--accent-hover); }
+
+        .hours-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            margin-top: 34px;
+        }
+        .hours-card h3 {
+            font-size: 1rem;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+        .hours-table { width: 100%; border-collapse: collapse; }
+        .hours-table td {
+            padding: 8px 0;
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            border-bottom: 1px solid var(--border-soft);
+        }
+        .hours-table td:first-child {
+            color: var(--text);
+            width: 100px;
+            font-weight: 600;
+        }
+        .hours-table tr:last-child td { border-bottom: none; }
+
+        .map-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1px;
+            overflow: hidden;
+        }
+        .map-card img {
+            width: 100%; height: auto; display: block;
+            border-radius: var(--radius);
+        }
+        .map-link {
+            display: block;
+            text-align: center;
+            margin-top: 12px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+        .map-link:hover { color: var(--accent); }
+
+        /* =====================================================================
+           Footer
+           ===================================================================== */
+        footer {
+            background: var(--text);
+            color: #BFC6C1;
+            padding: 72px 0 32px;
+            border-top: 1px solid #2A322F;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr 1fr 1fr;
+            gap: 46px;
+            margin-bottom: 48px;
+        }
+        .footer-brand {
+            max-width: 400px;
+        }
+        .footer-logo {
+            display: flex; align-items: center; gap: 10px;
+            margin-bottom: 14px;
+        }
+        .footer-logo img { width: 34px; height: 34px; border-radius: 8px; border: 1px solid #3A423F; }
+        .footer-logo span {
+            font-family: 'Instrument Serif', serif;
+            font-weight: 800; font-size: 1.2rem; color: #fff; letter-spacing: -0.02em;
+        }
+        .footer-logo span span { color: #8FBFA9; }
+        .footer-desc {
+            font-size: 0.92rem;
+            color: #8A9791;
+            line-height: 1.8;
+            margin-bottom: 18px;
+            max-width: 320px;
+        }
+        .footer-social { display: flex; gap: 12px; }
+        .footer-social a {
+            width: 36px; height: 36px;
+            border-radius: 8px;
+            background: #242C29;
+            color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.85rem;
+            transition: background var(--transition);
+        }
+        .footer-social a:hover { background: var(--accent); color: #fff; }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 12px; }
+        .footer-col ul li a {
+            color: #BFC6C1;
+            font-size: 0.92rem;
+            transition: color var(--transition);
+        }
+        .footer-col ul li a:hover { color: #8FBFA9; }
+
+        .footer-bottom {
+            border-top: 1px solid #2A322F;
+            padding-top: 24px;
+            text-align: center;
+            font-size: 0.82rem;
+            color: #757E7A;
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            right: 24px; bottom: 24px;
+            width: 46px; height: 46px;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.1rem;
+            display: flex; align-items: center; justify-content: center;
+            z-index: 900;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(20px);
+            transition: opacity 300ms ease, transform 300ms ease, background var(--transition);
+            box-shadow: 0 10px 24px rgba(47, 82, 73, 0.35);
+        }
+        .back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+        .back-to-top:hover { background: var(--accent-hover); }
+
+        /* =====================================================================
+           Responsive
+           ===================================================================== */
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+            .nav-cta { display: none; }
+            .mobile-menu { display: block; }
+
+            .hero-grid { grid-template-columns: 1fr; min-height: auto; }
+            .hero-text { padding: 72px 20px 40px; max-width: none; }
+            .hero-image { padding: 0 20px 64px; }
+            .hero-image .frame { height: 42vh; max-height: 420px; }
+
+            .feature { grid-template-columns: 1fr; gap: 32px; margin-bottom: 64px; padding-bottom: 40px; }
+            .feature-image .frame { height: 340px; }
+            .service-registry { grid-template-columns: 1fr; }
+
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .gallery-item:nth-child(4n+2) { grid-row: span 1; }
+            .gallery-item:nth-child(4n+4) { grid-row: span 1; }
+
+            .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+            .footer-brand { grid-column: 1 / -1; max-width: none; margin-bottom: 26px; }
+        }
+
+        @media (max-width: 640px) {
+            .topbar-inner { gap: 14px; font-size: 0.75rem; }
+            .nav-wrap { padding: 14px 0; }
+            .logo-img { width: 36px; height: 36px; border-radius: 8px; }
+            .logo-text { font-size: 1.15rem; }
+
+            .hero h1 { font-size: 2.1rem; margin-bottom: 16px; }
+            .hero-desc { font-size: 1rem; margin-bottom: 22px; }
+            .hero-actions { flex-direction: column; width: 100%; }
+            .hero-actions .btn { width: 100%; justify-content: center; }
+
+            .section { padding: 60px 0; }
+            .section-head { margin-bottom: 40px; }
+            .section-head h2 { font-size: 1.9rem; }
+
+            .feature { gap: 26px; margin-bottom: 52px; }
+            .feature-image .frame { height: 300px; }
+            .feature-title { font-size: 1.6rem; }
+
+            .gallery-grid { grid-template-columns: 1fr; }
+
+            .contact-grid { gap: 32px; }
+            .map-card img { border-radius: var(--radius-sm); }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+            .footer-brand { grid-column: 1; }
+
+            .back-to-top { right: 16px; bottom: 16px; width: 42px; height: 42px; font-size: 1rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+            .gallery-item:hover img { transform: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>📞 <a href="tel:+917996992979">+91 79969 92979</a></span>
+            <span>📍 <a href="https://www.google.com/maps/search/?api=1&query=12.9024231,77.6758276&query_place_id=ChIJR61TgVwTrjsRGuamFYRCq70" target="_blank">Kasavanahalli, Bangalore</a></span>
+            <span>⏰ Mon–Sat 10:30 AM – 8:00 PM</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo" aria-label="Navya's Skin & Hair Clinic">
+                <img src="assets/photo11.jpg" alt="Clinic logo" class="logo-img">
+                <div class="logo-text">Navya's <span>Skin &amp; Hair</span> Clinic</div>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#contact" class="nav-cta">Book Appointment</a>
+            <button class="mobile-menu" aria-label="Open menu" id="menu-btn">☰</button>
+        </div>
+    </header>
+
+    <div class="menu-overlay" id="menu-overlay"></div>
+    <div class="menu-panel" id="menu-panel">
+        <button class="menu-close" aria-label="Close menu" id="menu-close">✕</button>
+        <a href="#" class="logo" aria-label="Navya's Skin & Hair Clinic">
+            <img src="assets/photo11.jpg" alt="Clinic logo" class="logo-img">
+            <div class="logo-text">Navya's <span>Skin &amp; Hair</span> Clinic</div>
+        </a>
+        <nav class="menu-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="https://wa.me/917996992979" class="menu-cta" target="_blank">WhatsApp Enquiry</a>
+    </div>
+
+    <main id="content">
+
+        <!-- Hero -->
+        <section class="hero" id="home" aria-label="Hero">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <p class="hero-kicker">Navya's Skin &amp; Hair Clinic</p>
+                    <h1>Healthy skin. Strong hair.<br>Personalized care you can trust.</h1>
+                    <p class="hero-desc">Led by Dr. Navya M — MBBS, MD Dermatology, Venereology &amp; Leprosy. Bespoke dermatology and aesthetic treatments for acne, hair fall, pigmentation, and skin rejuvenation in Kasavanahalli, Bangalore.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Book Appointment</a>
+                        <a href="tel:+917996992979" class="btn btn-outline">Call Clinic</a>
+                    </div>
+                    <p class="hero-trust">
+                        <span>Dermatologist-led</span>
+                        <span>·</span>
+                        <span>12+ years experience</span>
+                        <span>·</span>
+                        <span>Kasavanahalli, Opposite TRENDS</span>
+                        <span>·</span>
+                        <span>4.9★ (156 Google reviews)</span>
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <div class="frame">
+                        <img src="https://source.unsplash.com/1000x700/?dermatology-clinic,skincare,beauty-clinic" alt="Navya's Skin &amp; Hair Clinic exterior, Kasavanahalli, Bangalore" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section section-alt" id="services" aria-label="Services">
+            <div class="container">
+                <div class="section-head">
+                    <p class="kicker">Treatments</p>
+                    <h2>Skin &amp; Hair Care, Tailored to You</h2>
+                    <p>Comprehensive dermatology and aesthetic treatments, personalized to your skin and hair by Dr. Navya M.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-body">
+                        <h3 class="feature-title">Acne &amp; Pigmentation Treatment</h3>
+                        <p class="feature-desc">Targeted medical therapy for acne, acne scars, dark spots, and uneven skin tone — customized to your skin type using medical-grade products and dermatologist-supervised procedures.</p>
+                        <p class="feature-desc" style="margin-bottom:24px;">Ideal for active breakouts, post-acne marks, melasma, and dull or uneven skin.</p>
+                        <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                    </div>
+                    <div class="feature-image">
+                        <div class="frame">
+                            <img src="https://source.unsplash.com/800x600/?acne,dermatology,clear-skin" alt="Acne &amp; pigmentation treatment — clear healthy skin" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature reverse">
+                    <div class="feature-image">
+                        <div class="frame">
+                            <img src="https://source.unsplash.com/800x600/?hair-fall,scalp-treatment,healthy-hair" alt="Hair fall &amp; restoration — healthy hair treatment" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="feature-body">
+                        <h3 class="feature-title">Hair Fall &amp; Restoration</h3>
+                        <p class="feature-desc">Advanced solutions for hair thinning and hair fall, including PRP therapy and dermatologist-recommended treatment plans tailored to your scalp and hair type.</p>
+                        <p class="feature-desc" style="margin-bottom:24px;">Suitable for pattern hair loss, excessive shedding, and weakened hair roots.</p>
+                        <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-body">
+                        <h3 class="feature-title">Skin Rejuvenation &amp; Glow</h3>
+                        <p class="feature-desc">Chemical peels, medi-facials, and rejuvenation treatments for smoother, radiant, and healthier-looking skin — with visible, lasting improvement in skin texture.</p>
+                        <p class="feature-desc" style="margin-bottom:24px;">Designed to refresh dull skin, refine pores, and restore a natural glow.</p>
+                        <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                    </div>
+                    <div class="feature-image">
+                        <div class="frame">
+                            <img src="https://source.unsplash.com/800x600/?glowing-skin,facial,rejuvenation" alt="Skin rejuvenation &amp; glow — radiant skin" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="kicker" style="margin-bottom:6px;">All services</p>
+                <div class="service-registry">
+                    <div class="service-item">
+                        <span class="service-number">01</span>
+                        <div>
+                            <h4>Skin Treatments</h4>
+                            <p>Acne care, pigmentation, anti-ageing, chemical peels, and skin rejuvenation.</p>
+                        </div>
+                        <a href="#contact" class="btn-link">Book →</a>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-number">02</span>
+                        <div>
+                            <h4>Hair Restoration</h4>
+                            <p>Hair fall control, PRP therapy, and dermatological hair solutions.</p>
+                        </div>
+                        <a href="#contact" class="btn-link">Book →</a>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-number">03</span>
+                        <div>
+                            <h4>Cosmetology</h4>
+                            <p>Medical-grade facials, glow treatments, and aesthetic skin procedures.</p>
+                        </div>
+                        <a href="#contact" class="btn-link">Book →</a>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-number">04</span>
+                        <div>
+                            <h4>Doctor Consultation</h4>
+                            <p>Personalized dermatology consultation by Dr. Navya M.</p>
+                        </div>
+                        <a href="#contact" class="btn-link">Book →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="section reviews" id="reviews" aria-label="Patient reviews">
+            <div class="container">
+                <div class="section-head">
+                    <p class="kicker">Patient voices</p>
+                    <h2>What Our Patients Say</h2>
+                    <p>4.9★ average rating based on 156 Google reviews.</p>
+                </div>
+
+                <div class="review-slider" aria-roledescription="carousel">
+                    <div class="review-card active">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-quote">"Dr. Navya is excellent at what she does. I consulted her for hair and skin concerns, and the improvement in my skin is clearly visible now. The environment is clean and the staff is very supportive."</p>
+                        <div class="review-meta">
+                            <span class="review-author">Verified Patient</span>
+                            <span class="review-source">Google · Verified Patient</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-quote">"Professional and patient. The clean environment and spacious facilities are excellent. I'm happy with the results of my treatment and would highly recommend the clinic."</p>
+                        <div class="review-meta">
+                            <span class="review-author">Verified Patient</span>
+                            <span class="review-source">Google · Verified Patient</span>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-quote">"Dr. Navya truly transformed my skin! After a few personalized sessions, my texture improved dramatically. The attention to detail was exceptional."</p>
+                        <div class="review-meta">
+                            <span class="review-author">Verified Patient</span>
+                            <span class="review-source">Google · Verified Patient</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-nav">
+                    <button aria-label="Previous review" id="review-prev">‹</button>
+                    <button aria-label="Next review" id="review-next">›</button>
+                </div>
+                <div class="review-dots" id="review-dots"></div>
+
+                <div class="review-cta">
+                    <a href="https://search.google.com/local/reviews?placeid=ChIJR61TgVwTrjsRGuamFYRCq70" target="_blank">Read all 156 reviews on Google →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section" id="gallery" aria-label="Clinic gallery">
+            <div class="container">
+                <div class="section-head">
+                    <p class="kicker">Clinic spaces</p>
+                    <h2>Clinic Gallery</h2>
+                    <div class="section-head p" style="margin-top:8px;">A look inside Navya's Skin &amp; Hair Clinic, Kasavanahalli.</div>
+                </div>
+
+                <div class="gallery-grid" role="list">
+                    <div class="gallery-item" role="listitem" aria-label="Clinic exterior" data-caption="Clinic exterior">
+                        <img src="assets/photo0.jpg" alt="Clinic exterior" loading="lazy">
+                        <span class="gallery-caption">Clinic exterior</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Clinic interior" data-caption="Clinic interior">
+                        <img src="assets/photo1.jpg" alt="Clinic interior" loading="lazy">
+                        <span class="gallery-caption">Clinic interior</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Reception area" data-caption="Reception area">
+                        <img src="assets/photo2.jpg" alt="Reception area" loading="lazy">
+                        <span class="gallery-caption">Reception area</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Treatment room" data-caption="Treatment room">
+                        <img src="assets/photo3.jpg" alt="Treatment room" loading="lazy">
+                        <span class="gallery-caption">Treatment room</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Clinic space" data-caption="Clinic space">
+                        <img src="assets/photo4.jpg" alt="Clinic space" loading="lazy">
+                        <span class="gallery-caption">Clinic space</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Clinic facilities" data-caption="Clinic facilities">
+                        <img src="assets/photo5.jpg" alt="Clinic facilities" loading="lazy">
+                        <span class="gallery-caption">Clinic facilities</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Waiting area" data-caption="Waiting area">
+                        <img src="assets/photo6.jpg" alt="Waiting area" loading="lazy">
+                        <span class="gallery-caption">Waiting area</span>
+                    </div>
+                    <div class="gallery-item" role="listitem" aria-label="Consultation room" data-caption="Consultation room">
+                        <img src="assets/photo8.jpg" alt="Consultation room" loading="lazy">
+                        <span class="gallery-caption">Consultation room</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA band -->
+        <section class="cta-band" id="book" aria-label="Book appointment">
+            <div class="container">
+                <h2>Ready for healthier skin &amp; hair?</h2>
+                <p>Book your consultation with Dr. Navya M at Navya's Skin &amp; Hair Clinic, Kasavanahalli.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary">Book Appointment</a>
+                    <a href="https://wa.me/917996992979" class="btn btn-whatsapp" target="_blank">WhatsApp Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact" aria-label="Contact &amp; location">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Visit Us</h2>
+                        <p class="intro">We are located at #603, Corner Crest, on Sarjapur Road, opposite TRENDS, Kasavanahalli, Bengaluru.</p>
+
+                        <div class="contact-item">
+                            <div class="mark">📍</div>
+                            <div>
+                                <h3>Address</h3>
+                                <p>#603, Corner Crest, 3rd Floor, 2nd Main, KPC Layout, Sarjapur Road, Opposite TRENDS, Kasavanahalli, Bengaluru, Karnataka 560035</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="mark">📞</div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p><a href="tel:+917996992979">+91 79969 92979</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="mark">💬</div>
+                            <div>
+                                <h3>WhatsApp</h3>
+                                <p><a href="https://wa.me/917996992979" target="_blank">Chat on WhatsApp</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="mark">⏰</div>
+                            <div>
+                                <h3>Hours</h3>
+                                <p>Mon–Sat: 10:30 AM – 1:00 PM &amp; 4:30 PM – 8:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        <div class="hours-card">
+                            <h3>Clinic Timings</h3>
+                            <table class="hours-table">
+                                <tr><td>Monday</td><td>10:30 AM – 1:00 PM · 4:30 – 8:00 PM</td></tr>
+                                <tr><td>Tuesday</td><td>4:00 PM – 8:00 PM</td></tr>
+                                <tr><td>Wednesday</td><td>10:30 AM – 1:00 PM · 4:00 – 8:00 PM</td></tr>
+                                <tr><td>Thursday</td><td>4:00 PM – 8:00 PM</td></tr>
+                                <tr><td>Friday</td><td>4:00 PM – 8:00 PM</td></tr>
+                                <tr><td>Saturday</td><td>11:00 AM – 1:00 PM · 4:00 – 8:00 PM</td></tr>
+                                <tr><td>Sunday</td><td>Closed</td></tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <img src="https://staticmap.openstreetmap.de/staticmap.php?center=12.9024189,77.6757891&zoom=15&size=800x500&markers=12.9024189,77.6757891" alt="Map of Navya's Skin &amp; Hair Clinic, Kasavanahalli, Bangalore" loading="lazy">
+                        <a href="https://www.google.com/maps/search/?api=1&query=12.9024231,77.6758276&query_place_id=ChIJR61TgVwTrjsRGuamFYRCq70" target="_blank" class="map-link">View larger map on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/photo11.jpg" alt="Clinic logo">
+                        <span>Navya's <span>Skin &amp; Hair</span> Clinic</span>
+                    </div>
+                    <p class="footer-desc">Dermatologist-led skin and hair care in Kasavanahalli, Bangalore. Personalized treatments by Dr. Navya M.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/dr_navyas_clinic/" target="_blank" title="Instagram">IN</a>
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.localsaathi.in/business/navyas-skin-and-hair-clinic-in-kasavanahalli-in-bengaluru" target="_blank" title="Facebook">FB</a>
+                        <a href="https://wa.me/917996992979" target="_blank" title="WhatsApp">WA</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Skin Treatments</a></li>
+                        <li><a href="#services">Hair Restoration</a></li>
+                        <li><a href="#services">Cosmetology</a></li>
+                        <li><a href="#services">Doctor Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+917996992979">+91 79969 92979</a></li>
+                        <li><a href="https://wa.me/917996992979" target="_blank">WhatsApp Enquiry</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=12.9024231,77.6758276&query_place_id=ChIJR61TgVwTrjsRGuamFYRCq70" target="_blank">Get Directions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 Navya's Skin &amp; Hair Clinic. All rights reserved. · Kasavanahalli, Bengaluru, Karnataka 560035
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    window.scrollTo({ top: target.offsetTop - 72, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Mobile menu
+        const btn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('menu-close');
+        const overlay = document.getElementById('menu-overlay');
+        const panel = document.getElementById('menu-panel');
+
+        function openMenu() {
+            panel.classList.add('open');
+            overlay.classList.add('open');
+            document.documentElement.style.overflow = 'hidden';
+        }
+        function closeMenu() {
+            panel.classList.remove('open');
+            overlay.classList.remove('open');
+            document.documentElement.style.overflow = '';
+        }
+
+        if (btn && closeBtn && overlay && panel) {
+            btn.addEventListener('click', openMenu);
+            closeBtn.addEventListener('click', closeMenu);
+            overlay.addEventListener('click', closeMenu);
+            panel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+        }
+
+        // Review slider
+        const cards = document.querySelectorAll('.review-card');
+        const dotsContainer = document.getElementById('review-dots');
+        let current = 0;
+
+        function buildDots() {
+            cards.forEach((_, i) => {
+                const d = document.createElement('button');
+                d.setAttribute('aria-label', `Review ${i + 1}`);
+                if (i === 0) d.classList.add('active');
+                d.addEventListener('click', () => show(i));
+                dotsContainer.appendChild(d);
+            });
+        }
+        function show(i) {
+            current = (i + cards.length) % cards.length;
+            cards.forEach((c, idx) => {
+                c.classList.toggle('active', idx === current);
+            });
+            dotsContainer.querySelectorAll('button').forEach((d, idx) => {
+                d.classList.toggle('active', idx === current);
+            });
+        }
+        document.getElementById('review-prev').addEventListener('click', () => show(current - 1));
+        document.getElementById('review-next').addEventListener('click', () => show(current + 1));
+        buildDots();
+
+        // Lightbox
+        const lightbox = document.createElement('div');
+        lightbox.className = 'lightbox';
+        lightbox.innerHTML = `
+            <button class="lightbox-close" aria-label="Close">✕</button>
+            <img src="" alt="">
+            <p class="lightbox-caption"></p>
+        `;
+        document.body.appendChild(lightbox);
+        const lbImg = lightbox.querySelector('img');
+        const lbCap = lightbox.querySelector('.lightbox-caption');
+        const lbClose = lightbox.querySelector('.lightbox-close');
+
+        function openLightbox(src, cap) {
+            lbImg.src = src;
+            lbCap.textContent = cap || '';
+            lightbox.classList.add('open');
+            document.documentElement.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            document.documentElement.style.overflow = '';
+        }
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('img');
+                openLightbox(img.src, img.alt || item.getAttribute('data-caption'));
+            });
+        });
+        lbClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        // Back to top
+        const btt = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) btt.classList.add('show');
+            else btt.classList.remove('show');
+        });
+        btt.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
